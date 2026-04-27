@@ -1,0 +1,15 @@
+streamlit
+langchain
+langchain-community
+langchain-core
+langgraph
+langchain-groq
+chromadb
+langchain-chroma
+fastembed
+pypdf
+docx2txt
+langchain-classic
+flashrank
+plotly
+rank_bm25
